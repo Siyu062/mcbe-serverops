@@ -1,0 +1,12 @@
+# 機密情報・環境変数
+.env
+config.sh
+secret.env
+
+# ログファイル等
+*.log
+logs/
+
+# Pythonのキャッシュ
+__pycache__/
+*.pyc
