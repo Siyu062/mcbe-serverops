@@ -31,5 +31,6 @@ Raspberry Pi上で稼働するMinecraft Bedrock Edition (MCBE) サーバーを�
 ├── monitor_logs.sh      # エラーログのリアルタイム監視
 ├── backup*.sh           # Gitを用いたバックアップ実行スクリプト群
 ├── discord_send.sh      # Webhook経由でのメッセージ送信共通処理
-├── .env.sample          # Python用環境変数のひな形
-└── config.sh.sample     # Bash用設定変数のひな形
+│
+├── (.env)                # Python用環境変数
+└── (config.sh)           # Bash用設定変数
